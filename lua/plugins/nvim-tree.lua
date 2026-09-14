@@ -194,7 +194,6 @@ return {
           update_root = false,
           ignore_list = { "toggleterm", "term" },
         },
-        system_open = { cmd = "", args = {} },
         diagnostics = {
           enable = true,
           show_on_dirs = false,

@@ -1,11 +1,13 @@
 {
   "extras": [
     "plugins.extras.ai.claudecode",
-    "plugins.extras.ai.codex"
+    "plugins.extras.ai.qodercli",
+    "plugins.extras.ai.codex",
+    "plugins.extras.editor.visual-multi"
   ],
   "install_version": 8,
   "news": {
-    "doc/news.txt": "25653"
+    "doc/news.txt": "25931"
   },
   "version": 8
 }
